@@ -1,0 +1,105 @@
+/*
+  Shared design tokens. Read by CSS and by the Three.js scene (src/scene/theme.ts).
+  Palette is derived from the Perplexity Brand Hub (Off Black #121516, Off White #FAF8F5,
+  Turquoise ramp #20808D …). Interpretation, not a copy.
+*/
+:root {
+  color-scheme: light;
+  --font-sans: "Figtree Variable", "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --bg: #f6f2ec;
+  --ink: #142224;
+  --ink-muted: #56625f;
+  --line: rgba(20, 34, 36, 0.09);
+  --line-strong: rgba(20, 34, 36, 0.16);
+  --control-bg: rgba(255, 255, 255, 0.62);
+  --control-bg-hover: rgba(255, 255, 255, 0.92);
+  --accent: #1a6872;
+  --on-accent: #ffffff;
+  --accent-hover: #114f56;
+  --accent-soft: rgba(32, 128, 141, 0.16);
+  --track-off: #cdd3d0;
+  --knob: #ffffff;
+  --focus: #20808d;
+  --flamingo: #f497a9;
+
+  /* scene */
+  --scene-ring: var(--ink);
+  --world-center: #2a3d40;
+  --world-edge: #121b1d;
+  --floor-shadow: rgba(20, 34, 36, 0.16);
+  --world-glow: #2ca0ab;
+  --world-beat: #f6a3b4;
+  --world-bars: #f9d6dc;
+  --scene-key: 2.3;
+  --scene-fill: 1.15;
+  --scene-rim: #ffd9e0;
+  --scene-rim-strength: 0.32;
+  --scene-shadow: #0b2a2e;
+  --scene-shadow-opacity: 0.12;
+  --orbit-opacity: 1;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --floor-shadow: rgba(53, 189, 200, 0.14);
+  --bg: #0c2124;
+  --ink: #f3efe8;
+  --ink-muted: #a7b4b2;
+  --line: rgba(243, 239, 232, 0.08);
+  --line-strong: rgba(243, 239, 232, 0.18);
+  --control-bg: rgba(8, 31, 34, 0.55);
+  --control-bg-hover: rgba(17, 79, 86, 0.55);
+  --accent: #2ca0ab;
+  --on-accent: #0c2124;
+  --accent-hover: #4fb8c2;
+  --accent-soft: rgba(53, 189, 200, 0.16);
+  --track-off: #33494b;
+  --knob: #f3efe8;
+  --focus: #35bdc8;
+
+  --world-center: #233a3e;
+  --world-edge: #0b1416;
+  --world-glow: #35bdc8;
+  --world-beat: #f6a3b4;
+  --world-bars: #f9d6dc;
+  --scene-key: 1.9;
+  --scene-fill: 0.95;
+  --scene-rim: #8fe3ea;
+  --scene-rim-strength: 0.38;
+  --scene-shadow: #000000;
+  --scene-shadow-opacity: 0.28;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --floor-shadow: rgba(53, 189, 200, 0.14);
+    --bg: #0c2124;
+    --ink: #f3efe8;
+    --ink-muted: #a7b4b2;
+    --line: rgba(243, 239, 232, 0.08);
+    --line-strong: rgba(243, 239, 232, 0.18);
+    --control-bg: rgba(8, 31, 34, 0.55);
+    --control-bg-hover: rgba(17, 79, 86, 0.55);
+    --accent: #2ca0ab;
+    --on-accent: #0c2124;
+    --accent-hover: #4fb8c2;
+    --accent-soft: rgba(53, 189, 200, 0.16);
+    --track-off: #33494b;
+    --knob: #f3efe8;
+    --focus: #35bdc8;
+
+    --world-center: #233a3e;
+    --world-edge: #0b1416;
+    --world-glow: #35bdc8;
+    --world-beat: #f6a3b4;
+    --world-bars: #f9d6dc;
+    --scene-key: 1.9;
+    --scene-fill: 0.95;
+    --scene-rim: #8fe3ea;
+    --scene-rim-strength: 0.38;
+    --scene-shadow: #000000;
+    --scene-shadow-opacity: 0.28;
+  }
+}
